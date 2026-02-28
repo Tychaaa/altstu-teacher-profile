@@ -1,0 +1,65 @@
+{
+  "http": {
+    "timeout_seconds": 6,
+    "retries": 1,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+    "cache_ttl_hours": 24
+  },
+  "sources": {
+    "staff": {
+      "name": "staff",
+      "start_urls": [
+        "https://www.altstu.ru/sveden/employees/",
+        "https://www.altstu.ru/structure/",
+        "https://www.altstu.ru/main/phones/"
+      ],
+      "max_pages": 10,
+      "crawl_time_limit_seconds": 6,
+      "selectors": {
+        "card": "",
+        "fio": "",
+        "department": "",
+        "position": "",
+        "email": "",
+        "phone": "",
+        "room": ""
+      }
+    },
+    "schedule": {
+      "name": "schedule",
+      "start_urls": [
+        "https://www.altstu.ru/schedule/",
+        "https://www.altstu.ru/main/article/eios/"
+      ],
+      "max_pages": 10,
+      "crawl_time_limit_seconds": 6,
+      "selectors": {
+        "row": "",
+        "date": "",
+        "time": "",
+        "discipline": "",
+        "group": "",
+        "room": "",
+        "format": ""
+      }
+    },
+    "news": {
+      "name": "news",
+      "start_urls": [
+        "https://www.altstu.ru/main/events/category/1/",
+        "https://www.altstu.ru/main/events/category/2/",
+        "https://www.altstu.ru/main/events/category/3/",
+        "https://www.altstu.ru/main/events/category/4/"
+      ],
+      "max_pages": 10,
+      "crawl_time_limit_seconds": 6,
+      "max_mentions": 5,
+      "selectors": {
+        "item": "",
+        "title": "",
+        "date": "",
+        "snippet": ""
+      }
+    }
+  }
+}
